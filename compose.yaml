@@ -1,0 +1,7 @@
+﻿services:
+  finance-tracker-api:
+    image: finance-tracker-api
+    build:
+      context: .
+      dockerfile: finance-tracker-api/Dockerfile
+
